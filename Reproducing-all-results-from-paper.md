@@ -8,7 +8,7 @@
 
 4. Load the comparison datasets
 
-&nbsp;&nbsp;&nbsp;&nbsp; 4.1. Load non-edge dataset
+&nbsp;&nbsp;&nbsp;&nbsp; 4.1. [Load non-edge dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Download-non-edge-dataset)
 
 &nbsp;&nbsp;&nbsp;&nbsp; 4.2. Load edge dataset
 
