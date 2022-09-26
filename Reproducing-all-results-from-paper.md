@@ -6,3 +6,17 @@
 
 3. Follow [this](https://github.com/AllenCell/cvapipe_analysis/wiki/cvapipe-steps) to run steps of `cvapipe_analysis`.
 
+4. Load the comparison datasets
+
+4.1. Load non-edge dataset following this
+
+4.2. Load edge dataset following this
+
+4.3. Load i1 dataset following this
+
+4.3. Load m1 dataset following this
+
+4.4. Load i2 dataset following this
+
+4.5. Load m2 dataset following this
+
