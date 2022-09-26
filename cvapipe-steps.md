@@ -1,4 +1,4 @@
-After getting the data loaded to your `staging/loaddata` folder, see below how to run each step of `cvapipe_analysis`. Keep in mind that these steps are controlled through a configuration file that can be found in your staging folder. To learn more about the configuration file and the parameters in it, please see this.
+After getting the data loaded to your `staging/loaddata` folder, see below how to run each step of `cvapipe_analysis`. Keep in mind that these steps are controlled via a [configuration file](https://github.com/AllenCell/cvapipe_analysis/wiki/Configuration-file) that can be found in your staging folder. To learn more about the configuration file and the parameters in it, please see this.
 
 1. Compute features
 
