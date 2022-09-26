@@ -12,11 +12,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; 4.2. [Load edge dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Load-edge-dataset)
 
-&nbsp;&nbsp;&nbsp;&nbsp; 4.3. Load i1 dataset
+&nbsp;&nbsp;&nbsp;&nbsp; 4.3. [Load i1 dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Load-i1-dataset)
 
-&nbsp;&nbsp;&nbsp;&nbsp; 4.3. Load m1 dataset
+&nbsp;&nbsp;&nbsp;&nbsp; 4.3. [Load m1 dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Load-m1-dataset)
 
-&nbsp;&nbsp;&nbsp;&nbsp; 4.4. Load i2 dataset
+&nbsp;&nbsp;&nbsp;&nbsp; 4.4. [Load i2 dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Load-i2-dataset)
 
-&nbsp;&nbsp;&nbsp;&nbsp; 4.5. Load m2 dataset
+&nbsp;&nbsp;&nbsp;&nbsp; 4.5. [Load m2 dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Load-m2-dataset)
 
