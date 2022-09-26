@@ -50,7 +50,9 @@ NUC_shcoeffs_L2M0C_lcc    -1.758686      1.758686      8.578385
 MEM_shcoeffs_L4M0C_lcc     0.972720      0.972720      4.744657
 ```
 
-and a pairwise correlation plot between each principal component. When running this on custom datasets, we suggest adjusting the removal percentage of cells (`removal_pct `) in the configuration file if you observe outliers in this plot.
+and a pairwise correlation plot between each principal component. When running this on custom datasets, we suggest adjusting the removal percentage of cells (`removal_pct `) in the [configuration file](https://github.com/AllenCell/cvapipe_analysis/wiki/Configuration-file) if you observe outliers in this plot.
+
+The folder `staging/avgshape` contains animated GIFs for each shape mode along each of the three dimensions. These is also provided as VTK files that can be loaded in 3D viz softwares like [Paraview](https://www.paraview.org/). so you can interpret what the shape modes are. The GIFs are also combined together in a TIF file named combined.tif that can be loaded in ImageJ, for example.
 
 4. Parameterization
 
@@ -68,6 +70,8 @@ This step will generate the average PILRs and average morphed cells per structur
 python aggregation run --staging /path/to/staging/folder
 ```
 
+Results are stored in the folders `staging/aggregation/aggmorph/` and `staging/aggregation/repsagg/`. Example of results files in the first folder is `avg-STR-ATP2A2-NUC_MEM_PC6-3.tif`, representing the average morphed cell of ATP2A2 in shape mode 3 and map point 3.
+
 6. Correlation
 
 This step will compute correlations between all pairs of cells in the same region of shape space.
@@ -75,6 +79,8 @@ This step will compute correlations between all pairs of cells in the same regio
 ```bash
 python correlation run --staging /path/to/staging/folder
 ```
+
+Correlation values are stored as a matrix in the folder `staging/correlation/values/` as TIF files. The element (i,j) of this matrix corresponds to the correlation between PILRs of cells i and j. These cells are specified by their ids in CSV files. For example, the file `avg-STR-NUC_MEM_PC1-5.tif` contains the correlation between all cells that fall into map point bin 5 of shape mode 1. The corresponding cell ids are specified in the file `avg-STR-NUC_MEM_PC1-5.csv`.
 
 7. Stereotypy
 
