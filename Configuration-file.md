@@ -102,3 +102,15 @@ shapespace:
         # limits of x and y axies in the animated GIFs
         limits: [-150, 150, -80, 80]
 ```
+
+### 5. Parameterization
+
+In order to create the parameterized intracellular location representation (PILR) for each cell, we specify the alias representing the inner boundary (NUC for nucleus) and outer boundary (MEM for cell membrane). We also specify the alias we want to represent (STR for structure segmentation) and the number of interpolating points.
+
+```
+parameterization:
+    inner: "NUC"
+    outer: "MEM"
+    parameterize: ["STR"]
+    number_of_interpolating_points: 32
+```
