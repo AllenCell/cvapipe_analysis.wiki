@@ -2,4 +2,4 @@
 
 1. Follow [this](https://github.com/AllenCell/cvapipe_analysis/wiki/Installing-cvapipe) to install `cvapipe_analysis`.
 
-2. Load the full single cell image dataset using this.
+2. Load the full single cell image dataset using [this](https://github.com/AllenCell/cvapipe_analysis/wiki/Download-full-dataset).
