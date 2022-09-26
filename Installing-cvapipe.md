@@ -30,3 +30,5 @@ pip install -e .
 ```bash
 python -c "from cvapipe_analysis.tools import general; general.check_installation()"
 ```
+
+You should see this message: `:: cvapipe_analysis seems to be properly installed! ::`.
