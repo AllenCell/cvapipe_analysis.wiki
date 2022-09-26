@@ -4,4 +4,4 @@ Use the step `loaddata` to download the full single cell images dataset:
 cvapipe_analysis loaddata run --staging /path/to/staging/folder --dataset non-edges
 ```
 
-Make sure to use a different folder from the one used for the main dataset.
+Make sure to use a new staging folder otherwise existing data will be overwritten.
