@@ -24,6 +24,34 @@ This step will use the spherical harmonics coefficients to compute the shape spa
 python shapemode run --staging /path/to/staging/folder
 ```
 
+Folder `staging/shapemdoe/pca` will contain a plot for the explained variance by each principal component like this:
+
+<img width="570" alt="image" src="https://user-images.githubusercontent.com/7592099/192386915-988c1287-779c-4124-a049-332adebffe40.png">
+
+A table with feature importance like this:
+
+```
+Explained variance NUC_MEM_PC1=21.6%
+                        NUC_MEM_PC1  NUC_MEM_aPC1  NUC_MEM_cPC1
+features                                                       
+MEM_shcoeffs_L2M0C_lcc     5.641941      5.641941     16.811509
+MEM_shcoeffs_L0M0C_lcc     3.924941      3.924941     11.695298
+NUC_shcoeffs_L2M0C_lcc     3.483849      3.483849     10.380958
+MEM_shcoeffs_L4M0C_lcc    -3.435271      3.435271     10.236208
+NUC_shcoeffs_L0M0C_lcc     3.018635      3.018635      8.994742
+
+Explained variance NUC_MEM_PC2=12.8%
+                        NUC_MEM_PC2  NUC_MEM_aPC2  NUC_MEM_cPC2
+features                                                       
+MEM_shcoeffs_L0M0C_lcc     5.140302      5.140302     25.072968
+NUC_shcoeffs_L0M0C_lcc     3.226166      3.226166     15.736344
+MEM_shcoeffs_L2M0C_lcc    -3.204831      3.204831     15.632278
+NUC_shcoeffs_L2M0C_lcc    -1.758686      1.758686      8.578385
+MEM_shcoeffs_L4M0C_lcc     0.972720      0.972720      4.744657
+```
+
+and a pairwise correlation plot between each principal component. When running this on custom datasets, we suggest adjusting the removal percentage of cells (`removal_pct `) in the configuration file if you observe outliers in this plot.
+
 4. Parameterization
 
 This step will create the PILR representation for each cell.
