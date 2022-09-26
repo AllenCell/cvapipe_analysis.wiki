@@ -20,3 +20,4 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; 4.5. [Load m2 dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Load-m2-dataset)
 
+5. Follow [this](https://github.com/AllenCell/cvapipe_analysis/wiki/cvapipe-steps) to run steps of `cvapipe_analysis` for each of the comparison datasets downloaded above.
