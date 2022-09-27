@@ -1,5 +1,6 @@
 Home
 Installation
+Installation
 Roadmap
 Usage
 Usage: Command line modifiers
