@@ -1,6 +1,10 @@
 After getting the data loaded to your `staging/loaddata` folder, see below how to run each step of `cvapipe_analysis`. Keep in mind that these steps are controlled via a [configuration file](https://github.com/AllenCell/cvapipe_analysis/wiki/Configuration-file) that can be found in your staging folder. To learn more about the configuration file and the parameters in it, please see this.
 
-1. Compute features
+1. Adjust the configuration file according to the input dataset
+
+Click here to read more about how to adjust the configuration file.
+
+2. Compute features
 
 This step will extract single cell features, including the spherical harmonics coefficients as specified in the configuration file.
 
@@ -8,7 +12,7 @@ This step will extract single cell features, including the spherical harmonics c
 python computefeatures run --staging /path/to/staging/folder
 ```
 
-2. Preprocessing
+3. Preprocessing
 
 The preprocessing included mitotic cells removal and outlier detection. These filtering can be turn off in the configuration file.
 
@@ -16,7 +20,7 @@ The preprocessing included mitotic cells removal and outlier detection. These fi
 python preprocessing run --staging /path/to/staging/folder
 ```
 
-3. Shape modes
+4. Shape modes
 
 This step will use the spherical harmonics coefficients to compute the shape space of the input dataset. Shape space details like the number of shape modes and map points, can be changed in the configuration file.
 
@@ -54,7 +58,7 @@ and a pairwise correlation plot between each principal component. When running t
 
 The folder `staging/avgshape` contains animated GIFs for each shape mode along each of the three dimensions. These is also provided as VTK files that can be loaded in 3D viz softwares like [Paraview](https://www.paraview.org/). so you can interpret what the shape modes are. The GIFs are also combined together in a TIF file named combined.tif that can be loaded in ImageJ, for example.
 
-4. Parameterization
+5. Parameterization
 
 This step will create the PILR representation for each cell.
 
@@ -62,7 +66,7 @@ This step will create the PILR representation for each cell.
 python parameterization run --staging /path/to/staging/folder
 ```
 
-5. Aggregation
+6. Aggregation
 
 This step will generate the average PILRs and average morphed cells per structure.
 
@@ -72,7 +76,7 @@ python aggregation run --staging /path/to/staging/folder
 
 Results are stored in the folders `staging/aggregation/aggmorph/` and `staging/aggregation/repsagg/`. Example of results files in the first folder is `avg-STR-ATP2A2-NUC_MEM_PC6-3.tif`, representing the average morphed cell of ATP2A2 in shape mode 3 and map point 3.
 
-6. Correlation
+7. Correlation
 
 This step will compute correlations between all pairs of cells in the same region of shape space.
 
@@ -82,7 +86,7 @@ python correlation run --staging /path/to/staging/folder
 
 Correlation values are stored as a matrix in the folder `staging/correlation/values/` as TIF files. The element (i,j) of this matrix corresponds to the correlation between PILRs of cells i and j. These cells are specified by their ids in CSV files. For example, the file `avg-STR-NUC_MEM_PC1-5.tif` contains the correlation between all cells that fall into map point bin 5 of shape mode 1. The corresponding cell ids are specified in the file `avg-STR-NUC_MEM_PC1-5.csv`.
 
-7. Stereotypy
+8. Stereotypy
 
 This step computed stereotypy values per structure.
 
@@ -90,7 +94,7 @@ This step computed stereotypy values per structure.
 python stereotypy run --staging /path/to/staging/folder
 ```
 
-8. Concordance
+9. Concordance
 
 This step computed concordance values per pairs of structures.
 
