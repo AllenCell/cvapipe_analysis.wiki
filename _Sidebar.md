@@ -7,6 +7,16 @@
 - [[Installing cvapipe]]
 - [[Configuration file]]
 
+## Paper reproducibility
+
+- [[Reproducing all results from paper]]
+- [[Reproducing segmentation dependent results]]
+
+## cvapipe on custom datasets
+
+- [[TBD]]
+- [[TBD]]
+
 ## Download data
 
 - [[Download full dataset]]
@@ -17,13 +27,3 @@
 - [[Download m1 dataset]]
 - [[Download i2 dataset]]
 - [[Download m2 dataset]]
-
-## Paper reproducibility
-
-- [[Reproducing all results from paper]]
-- [[Reproducing segmentation dependent results]]
-
-## cvapipe on custom datasets
-
-- [[TBD]]
-- [[TBD]]
