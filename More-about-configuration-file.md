@@ -144,3 +144,16 @@ shapespace:
         limits: [-150, 150, -80, 80]
 ```
 
+### 5. Custom dataset of cell and nuclear segmentation
+
+```
+data:
+    cell:
+        alias: MEM
+        channel: membrane
+        color: '#F200FF'
+    nucleus:
+        alias: NUC
+        channel: nucleus
+        color: '#3AADA7'
+```
