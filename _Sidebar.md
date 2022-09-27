@@ -1,12 +1,10 @@
 ## Home
 
 - [[Home]]
-- [[Getting Started]]
 
-## Home
+## Getting started
 
-- [[Authentication Flow]]
-- [[Administration]]
+- [[Installing cvapipe]]
 ...
 
 ## Infrastructure
