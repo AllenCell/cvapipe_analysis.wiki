@@ -5,7 +5,7 @@
 ## Getting started
 
 - [[Installing cvapipe]]
-...
+- [[The configuration file]]
 
 ## Infrastructure
 
