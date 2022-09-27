@@ -1,4 +1,4 @@
-## These are the steps necessary to run `cvapipe_analysis` in a small sample of the dataset:
+## These are the steps necessary to run `cvapipe_analysis` on a small sample of the dataset:
 
 1. Follow [this](https://github.com/AllenCell/cvapipe_analysis/wiki/Installing-cvapipe) to install `cvapipe_analysis`.
 
