@@ -30,7 +30,7 @@ Use the sidebar on the right to navigate sections.
 
 ### This can be done the following ways:**
 
-**1. Title???*. 
+**1. Title???** 
 
   * **All results**: this requires downloading the full single cell images dataset. You will need 8Tb of space in disk to store raw and segmented images. [Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/Reproducing-all-results-from-paper) if you are interested in this.
 
