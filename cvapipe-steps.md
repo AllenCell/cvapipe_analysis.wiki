@@ -50,7 +50,7 @@ NUC_shcoeffs_L2M0C_lcc    -1.758686      1.758686      8.578385
 MEM_shcoeffs_L4M0C_lcc     0.972720      0.972720      4.744657
 ```
 
-and a pairwise correlation plot between each principal component. When running this on custom datasets, we suggest adjusting the removal percentage of cells (`removal_pct `) in the [configuration file](https://github.com/AllenCell/cvapipe_analysis/wiki/Configuration-file) if you observe outliers in this plot.
+and a pairwise correlation plot between each principal component. When running this on custom datasets, we suggest adjusting the removal percentage of cells (`removal_pct`) in the [configuration file](https://github.com/AllenCell/cvapipe_analysis/wiki/Configuration-file) if you observe outliers in this plot.
 
 The folder `staging/avgshape` contains animated GIFs for each shape mode along each of the three dimensions. These is also provided as VTK files that can be loaded in 3D viz softwares like [Paraview](https://www.paraview.org/). so you can interpret what the shape modes are. The GIFs are also combined together in a TIF file named combined.tif that can be loaded in ImageJ, for example.
 
