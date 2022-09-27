@@ -5,13 +5,13 @@
 ## Getting started
 
 - [[Installing cvapipe]]
-- [[The configuration file]]
+- [[Configuration file]]
 
-## Infrastructure
+## Download data
 
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
+- [[Download full dataset]]
+- [[Download binary dataset]]
+- [[Download non-edge dataset]]
 ...
 
 ## Operations
