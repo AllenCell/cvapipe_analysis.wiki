@@ -26,9 +26,11 @@ Use the sidebar on the right to navigate sections.
  
 # Welcome to the cvapipe_analysis wiki!
 
-### The goals of this repo are:
+### The goal of this repo is to enable reproduction of results shown in the paper *Integrated intracellular organization and its variations in human iPS cells*.
 
-**1. Reproduce results shown in the paper *Integrated intracellular organization and its variations in human iPS cells*. This can be done in 3 levels**
+### This can be done the following ways:**
+
+**1. Title???*. 
 
   * **All results**: this requires downloading the full single cell images dataset. You will need 8Tb of space in disk to store raw and segmented images. [Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/Reproducing-all-results-from-paper) if you are interested in this.
 
