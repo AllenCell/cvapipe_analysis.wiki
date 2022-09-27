@@ -21,6 +21,7 @@
 
 - [[Download full dataset]]
 - [[Download binary dataset]]
+- [[Download test dataset]]
 - [[Download non-edge dataset]]
 - [[Download edge dataset]]
 - [[Download i1 dataset]]
