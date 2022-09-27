@@ -146,6 +146,8 @@ shapespace:
 
 ### 5. Custom dataset of cell and nuclear segmentation
 
+If your dataset contains single cell images representing cell and nuclear segmentation, you can use `cvapipe_analysis` to generate a shape space by adjusting the configuration file as
+
 ```
 data:
     cell:
@@ -156,4 +158,27 @@ data:
         alias: NUC
         channel: nucleus
         color: '#3AADA7'
+```
+
+```
+features:
+    aliases: ["NUC", "MEM"]
+    # Intensity features: specify aliases for raw image and
+    # corresponding segmentation mask.
+    intensity:
+    # SHE - Spherical harmonics expansion
+    SHE:
+        alignment:
+            align: on
+            unique: off
+            reference: "cell"
+        aliases: ["NUC", "MEM"]
+        # Size of Gaussian kernal used to smooth the
+        # images before SHE coefficients calculation
+        sigma:
+            NUC: 2
+            MEM: 2
+        # Number of SHE coefficients used to describe cell
+        # and nuclear shape
+        lmax: 16
 ```
