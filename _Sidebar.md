@@ -17,6 +17,10 @@
 - [[TBD]]
 - [[TBD]]
 
+## Test mode
+
+- [[Download test dataset]]
+
 ## Download data
 
 - [[Download full dataset]]
