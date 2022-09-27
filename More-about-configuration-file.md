@@ -21,3 +21,28 @@ data:
         channel: struct_segmentation_roof
         color: '#000000'
 ```
+
+and
+
+```
+features:
+    aliases: ["NUC", "MEM", "STR"]
+    # Intensity features: specify aliases for raw image and
+    # corresponding segmentation mask.
+    intensity:
+    # SHE - Spherical harmonics expansion
+    SHE:
+        alignment:
+            align: on
+            unique: off
+            reference: "cell"
+        aliases: ["NUC", "MEM"]
+        # Size of Gaussian kernal used to smooth the
+        # images before SHE coefficients calculation
+        sigma:
+            NUC: 2
+            MEM: 2
+        # Number of SHE coefficients used to describe cell
+        # and nuclear shape
+        lmax: 16
+```
