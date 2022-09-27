@@ -1,4 +1,4 @@
-# My menu
+# cvapipe_analysis
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
