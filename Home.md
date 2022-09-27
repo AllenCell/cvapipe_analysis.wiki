@@ -32,9 +32,9 @@ Use the sidebar on the right to navigate sections.
 
 **1. Title for this section???** 
 
-**All results**: this requires downloading the full single cell images dataset. You will need 8Tb of space in disk to store raw and segmented images. [Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/Reproducing-all-results-from-paper) if you are interested in this.
+* **All results**: this requires downloading the full single cell images dataset. You will need 8Tb of space in disk to store raw and segmented images. [Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/Reproducing-all-results-from-paper) if you are interested in this.
 
-**Results that depend on segmentation only**: most results require only segmented images. In that case 100Gb of space in disk is required. Click here if you are interested in this.
+* **Results that depend on segmentation only**: most results require only segmented images. In that case 100Gb of space in disk is required. Click here if you are interested in this.
 
 **2. Test mode: run `cvapipe_analysis` in a small set of cells**
 
