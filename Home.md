@@ -13,7 +13,7 @@
 Click here if you are interested in this.
 
 
-##LYNDSAY'S SUGGESTIONS
+#LYNDSAY'S SUGGESTIONS
 
 # Welcome to the cvapipe_analysis wiki!
 ## The goals of this repo are:
