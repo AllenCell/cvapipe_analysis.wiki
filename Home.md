@@ -28,7 +28,7 @@ Use the sidebar on the right to navigate sections.
 
 ### The goal of this repo is to enable reproduction of results shown in the paper *Integrated intracellular organization and its variations in human iPS cells*.
 
-### This can be done the following ways:
+**This can be done the following 3 ways:**
 
 **1. Title for this section???** 
 
