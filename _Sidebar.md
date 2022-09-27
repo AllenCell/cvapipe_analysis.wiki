@@ -25,5 +25,5 @@
 
 ## cvapipe on custom datasets
 
-- [[Reproducing all results from paper]]
-- [[Reproducing segmentation dependent results]]
+- [[TBD]]
+- [[TBD]]
