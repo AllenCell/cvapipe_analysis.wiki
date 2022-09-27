@@ -16,9 +16,14 @@ Click here if you are interested in this.
 
  Click here if you are interested in this.
 
+
+***
+
+
 # LYNDSAY'S SUGGESTIONS
 
-Please choose your topic from the sidebar on the right.
+Use the sidebar on the right to navigate sections.
+ 
 # Welcome to the cvapipe_analysis wiki!
 
 ### The goals of this repo are:
@@ -29,11 +34,11 @@ Please choose your topic from the sidebar on the right.
 
   * **Results that depend on segmentation only**: most results require only segmented images. In that case 100Gb of space in disk is required. Click here if you are interested in this.
 
-**2. Test mode: run `cvapipe_analysis` in a small set of cells.**
+**2. Test mode: run `cvapipe_analysis` in a small set of cells**
 
-   Click here if you are interested in this.
+[Jump to this topic](#)
 
-**3. Apply the concepts of *shape space* and *PILR* used in the paper to custom data.**
+**3. Apply the concepts of *shape space* and *PILR* used in the paper to custom data**
 
- Click here if you are interested in this.
+[Jump to this topic](#)
 
