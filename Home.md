@@ -28,9 +28,9 @@ Use the sidebar on the right to navigate sections.
 
 ### The goal of this repo is to enable reproduction of results shown in the paper *Integrated intracellular organization and its variations in human iPS cells*.
 
-### This can be done the following ways:**
+### This can be done the following ways:
 
-**1. Title???** 
+**1. Title for this section???** 
 
   * **All results**: this requires downloading the full single cell images dataset. You will need 8Tb of space in disk to store raw and segmented images. [Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/Reproducing-all-results-from-paper) if you are interested in this.
 
@@ -38,9 +38,9 @@ Use the sidebar on the right to navigate sections.
 
 **2. Test mode: run `cvapipe_analysis` in a small set of cells**
 
-[Jump to this topic](#)
+[Jump to this section](#)
 
 **3. Apply the concepts of *shape space* and *PILR* used in the paper to custom data**
 
-[Jump to this topic](#)
+[Jump to this section](#)
 
