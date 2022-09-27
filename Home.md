@@ -2,7 +2,7 @@ Use the sidebar on the right to navigate sections.
  
 # Welcome to the cvapipe_analysis wiki!
 
-The main goal of this repo is to enable reproduction of results shown in the paper** *Integrated intracellular organization and its variations in human iPS cells*. We also hope this material can guide other users to apply the concepts used in the paper to their own datasets.
+The main goal of this repo is to enable reproduction of results shown in the paper *Integrated intracellular organization and its variations in human iPS cells*. We also hope this material can guide other users to apply the concepts used in the paper to their own datasets.
 
 ## 1. Reproducing results in the paper
 
