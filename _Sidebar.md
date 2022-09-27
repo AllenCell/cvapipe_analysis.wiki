@@ -19,7 +19,7 @@
 
 ## Test mode
 
-- [[Download test dataset]]
+- [[Running in test mode]]
 
 ## Download data
 
