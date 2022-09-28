@@ -2,7 +2,7 @@ After getting the data loaded to your `staging/loaddata` folder, see below how t
 
 ### 1. Adjust the configuration file according to the input dataset
 
-[Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/More-about-configuration-file) to read more about how to adjust the configuration file.
+<a href="https://github.com/AllenCell/cvapipe_analysis/wiki/More-about-configuration-file" target="_blank">Click here</a> to read more about how to adjust the configuration file.
 
 ### 2. Compute features
 
