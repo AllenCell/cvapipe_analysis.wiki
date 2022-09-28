@@ -43,7 +43,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; 4.3. [Download](https://github.com/AllenCell/cvapipe_analysis/wiki/Download-m1-dataset) m1 dataset
 
-&nbsp;&nbsp;&nbsp;&nbsp; 4.4. [Download i2 dataset](https://github.com/AllenCell/cvapipe_analysis/wiki/Download-i2-dataset)
+&nbsp;&nbsp;&nbsp;&nbsp; 4.4. [Download](https://github.com/AllenCell/cvapipe_analysis/wiki/Download-i2-dataset) i2 dataset
 
 &nbsp;&nbsp;&nbsp;&nbsp; 4.5. [Download](https://github.com/AllenCell/cvapipe_analysis/wiki/Download-m2-dataset) m2 dataset
 
