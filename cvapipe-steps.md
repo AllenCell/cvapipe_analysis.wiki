@@ -4,7 +4,7 @@ After getting the data loaded to your `staging/loaddata` folder, see below how t
 
 [Click here](https://github.com/AllenCell/cvapipe_analysis/wiki/More-about-configuration-file) to read more about how to adjust the configuration file.
 
-### 2. Compute [features](https://media.nature.com/lw767/magazine-assets/d41586-022-03020-z/d41586-022-03020-z_23547542.png?as=webp)
+### 2. Compute features
 
 This step will extract single cell features, including the spherical harmonics coefficients as specified in the configuration file.
 
